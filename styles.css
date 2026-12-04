@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #111;
+  margin: 0;
+  padding: 20px;
+  width: 100%;
+  font-family: sans-serif;
+  color: #fff;
+}
+
+header {
+  border: 2px solid blue;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  font-size: 2.4rem;
+  color: blue;
+  text-shadow: 0 0 10px blue;
+  text-align: center;
+  margin: 15px auto;
+}
+
+p {
+  font-size: 1.25rem;
+  color: #fff;
+  margin: 10px auto;
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 30px;
+  border: 3px solid blue;
+  display: block;
+  margin: 20px auto;
+  animation: aparecer linear;
+  animation-timeline: view();
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0.2;
+  }
+  20% {
+    opacity: 1;
+  }
+}
+
+div {
+  box-sizing: border-box;
+}
+
+/* Contenedores de las barras de porcentaje */
+.contenedor-div {
+  width: 100%;
+  max-width: 500px;
+  padding: 6px;
+  border-radius: 40px;
+  background-color: #fff;
+  border: 3px solid #48e;
+  margin: 10px auto;
+}
+
+.contenedor-porcentaje {
+  padding: 20px;
+  background-color: #48e;
+  border-radius: 32px;
+}
+
+/* Animaciones de scroll para cada barra */
+.porcentaje-20 {
+  animation: llenar-20 both;
+  animation-timeline: view();
+  animation-time-function: linear;
+  animation-range-start: 10%;
+  animation-range-end: 50%;
+}
+
+.porcentaje-60 {
+  animation: llenar-60 both;
+  animation-timeline: view();
+  animation-time-function: linear;
+  animation-range-start: 10%;
+  animation-range-end: 50%;
+}
+
+.porcentaje-80 {
+  animation: llenar-80 both;
+  animation-timeline: view();
+  animation-time-function: linear;
+  animation-range-start: 10%;
+  animation-range-end: 50%;
+}
+
+@keyframes llenar-20 {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 20%;
+  }
+}
+
+@keyframes llenar-60 {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 60%;
+  }
+}
+
+@keyframes llenar-80 {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 80%;
+  }
+}
+
+/* Sección Grid de cuadros animados */
+.content {
+  display: grid;
+  width: 100%;
+  max-width: 500px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin: 20px auto;
+  gap: 10px;
+  padding: 10px;
+  justify-content: space-between;
+}
+
+.cuadro-animado {
+  background-color: #000;
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+  margin: 10px auto;
+  animation: rodar both;
+  animation-timeline: view();
+  animation-timeline-function: linear;
+}
+
+@keyframes rodar {
+  from {
+    background-color: #000;
+    border-radius: 0;
+  }
+  to {
+    background-color: blue;
+    border-radius: 50%;
+  }
+}
